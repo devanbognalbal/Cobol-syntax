@@ -1,0 +1,29 @@
+       IDENTIFICATION DIVISION.
+       PROGRAM-ID. RECTANGLE.
+       //BOGNALBAL,DEVAN,S.
+
+
+       DATA DIVISION.
+       WORKING-STORAGE SECTION.
+       01 LENGTH-VALUE PIC 9(5)V99.
+       01 WIDTH-VALUE  PIC 9(5)V99.
+       01 NEW-AREA        PIC ZZZ9(3)V99.
+       01 PERIMETER    PIC ZZZ9(2)V99.
+
+       PROCEDURE DIVISION.
+           DISPLAY "ENTER LENGTH: ".
+           ACCEPT LENGTH-VALUE.
+
+           DISPLAY "ENTER WIDTH: ".
+           ACCEPT WIDTH-VALUE.
+
+           COMPUTE NEW-AREA =
+               LENGTH-VALUE * WIDTH-VALUE.
+
+           COMPUTE PERIMETER =
+               2 * (LENGTH-VALUE + WIDTH-VALUE).
+
+           DISPLAY "AREA = " NEW-AREA.
+           DISPLAY "PERIMETER = " PERIMETER.
+
+           STOP RUN.
